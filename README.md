@@ -1,142 +1,154 @@
 <div align="center">
 
-# 🎮 Ultra Ren'Py Translator
+# Ultra Translator — game translator for every engine
 
-**Traducí juegos Ren'Py, RPG Maker, Unity y Godot a tu idioma — automáticamente, en segundos.**
-*Translate Ren'Py, RPG Maker, Unity & Godot games to your language — automatically, in seconds.*
+**Translate Ren'Py, RPG Maker, Unity, Unreal Engine (UE4 / UE5), Godot, TyranoScript, Wolf RPG Editor and GameMaker games into 208 languages.**
+Free, portable, Windows. With **Babelith**, the game translates itself while you play.
 
-[![Última versión](https://img.shields.io/github/v/release/robinpierr/Ultra-Renpy-Translator-Public?label=Descargar&style=for-the-badge)](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest)
-[![Patreon](https://img.shields.io/badge/Patreon-Apóyanos-f96854?style=for-the-badge&logo=patreon)](https://www.patreon.com/cw/ultrarenpytranslator)
-[![Discord](https://img.shields.io/badge/Discord-Únete-5865F2?style=for-the-badge&logo=discord)](https://discord.gg/TzaPdszWG)
+*Formerly Ultra Ren'Py Translator.*
+
+[![Download](https://img.shields.io/github/v/release/robinpierr/Ultra-Renpy-Translator-Public?label=Download&style=for-the-badge)](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest)
+[![Website](https://img.shields.io/badge/Website-ultra--translator.com-7c5cff?style=for-the-badge)](https://www.ultra-translator.com/)
+[![Patreon](https://img.shields.io/badge/Patreon-Support-f96854?style=for-the-badge&logo=patreon)](https://www.patreon.com/cw/ultrarenpytranslator)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord)](https://discord.gg/TzaPdszWG)
+
+**[ultra-translator.com](https://www.ultra-translator.com/)** · [All engines](https://www.ultra-translator.com/engines) · [Español](#español)
 
 </div>
 
 ---
 
-## ⚡ Quick Start (English)
+## Quick start
 
-1. **[Download the latest `.zip`](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest)** → extract anywhere.
-2. Run **`UltraRenpyTranslator.exe`** (portable — no Python needed).
-3. Select your game's `.exe`, choose target language, pick **Bing (Ultra)** engine, hit **Translate**.
-4. Play the game — it's now in your language. ✅
+1. **[Download the latest `.zip`](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest)** and extract it anywhere.
+2. Run **`UltraRenpyTranslator.exe`** — portable, no Python needed, it updates itself.
+3. Drop the game folder in. It detects the engine and opens the right tab.
+4. Pick the language and translate — or install Babelith to translate live while you play.
 
-> 💡 **Tip:** Use **Bing (Ultra)** as the engine — it's the fastest and won't get your IP blocked.
-
----
-
-## 📖 ¿Qué es?
-
-**Ultra Ren'Py Translator** es una herramienta gratuita y portable para **traducir visual novels y juegos automáticamente** a cualquiera de **150+ idiomas**. No necesitás saber programar ni instalar nada: descargás, abrís, seleccionás el juego y traduce.
-
-Funciona con:
-- 🕹️ **Ren'Py** (6.x, 7.x, 8.x) — visual novels
-- 🎲 **RPG Maker** (MV / MZ / XP / VX / VX Ace)
-- 🧩 **Unity** (vía XUnity AutoTranslator + BepInEx)
-- 👾 **Godot** (experimental)
+**Requirements:** Windows 8 / 10 / 11, 64-bit.
 
 ---
 
-## ⬇️ Descarga e instalación
+## Supported game engines
 
-1. Andá a **[Releases](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest)** y bajá el `.zip` más reciente (`UltraRenpyTranslator-vX.YY.zip`, ~70 MB).
-2. **Extraé** el `.zip` en cualquier carpeta (Escritorio, Documentos, etc.).
-3. Ejecutá **`UltraRenpyTranslator.exe`**.
+| Engine | Versions | Full translation (before you play) | Babelith (live, in-game) |
+|---|---|---|---|
+| [**Ren'Py**](https://www.ultra-translator.com/renpy) | Ren'Py 7 and 8 · .rpyc · .rpa | ✅ `tl/` files | ✅ |
+| [**RPG Maker**](https://www.ultra-translator.com/rpg-maker) | MV · MZ · XP · VX · VX Ace | ✅ data files | ✅ MV / MZ |
+| [**Unity**](https://www.ultra-translator.com/unity) | Mono · IL2CPP | ✅ through the plugin's cache | ✅ |
+| [**Unreal Engine**](https://www.ultra-translator.com/unreal-engine) | UE4 · UE5 | — | ✅ |
+| [**Godot**](https://www.ultra-translator.com/godot) | Godot 3 · Godot 4 (up to 4.7) | ✅ Godot 4 | ✅ |
+| [**TyranoScript**](https://www.ultra-translator.com/tyranoscript) | .ks · .asar | ✅ scripts | ✅ |
+| [**Wolf RPG Editor**](https://www.ultra-translator.com/wolf-rpg) | 2.0x · 2.1x · 2.2x | — | ✅ |
+| [**GameMaker**](https://www.ultra-translator.com/gamemaker) | data.win · YYC | ✅ data.win + .ini/.txt | — |
 
-> ✅ **100% portable.** No requiere instalar Python ni dependencias. No modifica tu sistema.
-> 🔄 **Auto-actualizable.** El programa avisa cuando hay una versión nueva y se actualiza solo.
+### Ren'Py translator
+Extracts dialogue, choices and interface text, decompiles `.rpyc` scripts and `.rpa` archives, and writes the translation into Ren'Py's own `game/tl/` folder with a startup script that switches the language. Babelith translates live from inside the game, with Google, Bing or a local AI (Ollama, LM Studio). It also ports the translated game to Android (JoiPlay folder or APK).
+→ [How the Ren'Py translator works](https://www.ultra-translator.com/renpy)
 
-**Requisitos:** Windows 8 / 10 / 11 (64-bit).
+### RPG Maker translator (MV, MZ, VX Ace, VX, XP)
+Translates dialogue, database and menus in the game's data files after a backup, with font-size (MV/MZ) and window-size (VX Ace) options; encrypted XP / VX / VX Ace archives can be decrypted. On MV and MZ, Babelith is a plugin that translates live — including text built by plugins at runtime or decrypted by anti-translation plugins.
+→ [How the RPG Maker translator works](https://www.ultra-translator.com/rpg-maker)
 
----
+### Unity game translator (Mono and IL2CPP)
+Babelith installs as a BepInEx plugin (BepInEx 5 for Mono, 6 for IL2CPP — installed for you) and translates from inside the game: Unity UI and TextMeshPro text, Unity Localization tables, text inside images on IL2CPP, and fallback fonts for Chinese, Japanese and Korean. Shift+B opens its panel.
+→ [How the Unity translator works](https://www.ultra-translator.com/unity)
 
-## 🚀 Cómo usar (paso a paso)
+### Unreal Engine translator (UE4 and UE5)
+Unreal games are packed and compiled, so Babelith goes inside as a **UE4SS** mod (bundled) and translates live: UMG menus and dialogue, voice subtitles, and — for games whose interface is written in C++ (Slate) — their data and, when the game ships its `.pdb`, the menus, dialogue and choices themselves. Texts travel through a file bridge to the app, or to a hidden translator if the app is closed. Shift+B opens the in-game panel. Tested on UE 4.24, 4.27, 5.5 and 5.8.
+→ [How the Unreal Engine translator works](https://www.ultra-translator.com/unreal-engine)
 
-1. **Seleccioná el juego** → botón "📂 Seleccionar Juego" → elegí el `.exe` del juego.
-2. **Elegí el idioma destino** (ej. Español) en el desplegable "A:".
-3. **Elegí el motor** de traducción → recomendado: **Bing (Ultra) ⚡🌐**.
-4. *(Opcional)* Activá extras:
-   - 🧑 **Preservar nombres de personajes** — no traduce nombres propios (John, Sakura, etc.)
-   - 🔤 **Inyección de fuente** — para idiomas con caracteres especiales (japonés, ruso, árabe…)
-   - 📜 **Traducir menú** — traduce también la UI del motor Ren'Py
-5. Presioná **▶ INICIAR TRADUCCIÓN** y esperá (segundos a pocos minutos según el tamaño).
-6. **Abrí el juego** — ya está en tu idioma. 🎉
+### Godot game translator (Godot 3 and 4)
+Translates a Godot 4 game's data pack and repacks the `.exe` with a backup (with an optional capture mode for menus built on the fly); Babelith translates Godot 3 and 4 games live. Free with a Patreon follow.
+→ [How the Godot translator works](https://www.ultra-translator.com/godot)
 
-Para revertir, usá el botón **🗑️ Borrar Traducción**.
+### TyranoScript translator
+Rewrites the `.ks` scripts — and rebuilds `.asar` packs — after a backup, or Babelith translates live through the engine's own tag events.
+→ [How the TyranoScript translator works](https://www.ultra-translator.com/tyranoscript)
 
----
+### Wolf RPG Editor translator
+Babelith translates messages, choices, menus and the database once and serves them to the game through a small library next to it, without modifying the game's files. Wolf 2.x only draws Shift-JIS text, so accents are lost and only Latin-alphabet languages, Russian and Greek can be shown.
+→ [How the Wolf RPG Editor translator works](https://www.ultra-translator.com/wolf-rpg)
 
-## 🌐 Motores de traducción
-
-| Motor | Velocidad | Recomendación |
-|-------|-----------|---------------|
-| **Bing (Ultra) ⚡🌐** | ⚡⚡⚡ Muy rápido (1000-4000 str/s) | ⭐ **Recomendado** — no bloquea tu IP |
-| **Bing (Estable) 🛡️🌐** | ⚡⚡ Rápido | Si Bing Ultra falla |
-| **Google (ULTRA/Turbo/Estable)** | ⚡ Variable | Calidad alta, pero Google puede bloquear tu IP con uso intensivo |
-| **LLM (OpenRouter / Claude / OpenAI) 🤖** | 🐢 Más lento, máxima calidad | Para jerga, modismos y contenido que otros motores censuran *(requiere API key)* |
-
-> ⚠️ **¿Google te da error de "rate-limit"?** Es normal con uso intensivo — Google bloquea IPs que traducen mucho. **Cambiá a Bing (Ultra)**: es más rápido y no tiene ese problema. El programa también cambia automáticamente al LLM si lo tenés configurado.
-
----
-
-## ✨ Características
-
-- 🧠 **Caché inteligente** — re-traducir un juego (o uno parecido) es casi instantáneo.
-- 🤖 **3 motores de IA** (Claude, GPT, OpenRouter) para jerga, modismos y NSFW que Google censura.
-- 🔴 **Traducción en vivo** estilo XUnity — el juego se traduce mientras jugás.
-- 🧬 **Extracción profunda** — captura diálogos incluso en juegos con scripts empaquetados (`.rpa`) o custom.
-- 🧑 **Preservar nombres de personajes** — opción para no traducir nombres propios.
-- 🔤 **Inyección automática de fuentes** Unicode para idiomas asiáticos/cirílicos/árabes.
-- 🐛 **Reporte de diagnóstico** — exportá un reporte si algo sale mal, para resolverlo rápido.
-- 🔒 **Seguro** — conexiones HTTPS verificadas, sin telemetría invasiva.
+### GameMaker translator
+Rewrites the text inside `data.win` and the `.ini` / `.txt` files the game reads, with a backup and one-click restore. Works with games compiled to native code (YYC).
+→ [How the GameMaker translator works](https://www.ultra-translator.com/gamemaker)
 
 ---
 
-## ❓ Solución de problemas
+## Translation services
 
-| Problema | Solución |
-|----------|----------|
-| **Google da "rate-limit" / 0% éxito** | Cambiá a **Bing (Ultra)**. Google bloquea IPs con uso intensivo (esperá 12-24h o usá VPN). |
-| **El juego no se traduce / faltan diálogos** | Re-traducí con la última versión. Si persiste, exportá el **reporte de diagnóstico** y compartilo en Discord. |
-| **Error al abrir el `.exe`** | Bajá la **última versión** (versiones viejas tenían bugs ya corregidos). |
-| **El juego crashea al iniciar** | Borrá la traducción (🗑️) y re-traducí con la última versión. |
-| **Caracteres raros / cuadrados** | Activá **🔤 Inyección de Fuente** antes de traducir. |
+None of them needs an account, except the cloud AI, which uses your own key.
 
-📄 Si el programa falla, revisá el archivo **`ultra_renpy_crash_log.txt`** (se genera junto al `.exe`) y compartilo para diagnóstico.
-
----
-
-## 🤖 Configurar IA (opcional, avanzado)
-
-El motor **LLM** traduce jerga, modismos y NSFW que Google/Bing no pueden. Es opcional y requiere una API key:
-
-1. **OpenRouter** (recomendado): creá una cuenta gratis en [openrouter.ai](https://openrouter.ai), generá una API key.
-   - Con ~$5 USD de crédito traducís miles de strings con Gemini Flash.
-2. En el programa → sección **🤖 LLM Fallback** → pegá tu API key → guardá.
-3. Elegí **"LLM (OpenRouter) 🤖"** como motor, o dejalo como fallback automático.
+| Service | How it works |
+|---|---|
+| **Bing (Ultra)** — default | Microsoft's translator, a whole batch per request |
+| **Bing (Estable)** | The bing.com translator |
+| **Google** (ULTRA · Turbo · Estable · Chrome · Lotes) | Google's web translator, each with its own speed and rate limit |
+| **Multi-Engine** | Rotates Bing and Google and skips whichever is rate-limiting you |
+| **Local AI** | Ollama, LM Studio or llama.cpp on your own machine — private and free |
+| **Cloud AI** | OpenRouter, Claude or OpenAI, with your own API key |
+| **OCR** | A live OCR translator reads text on screen (Windows OCR); Ren'Py images can be translated and redrawn in place |
 
 ---
 
-## 💜 Apoyá el proyecto
+## Babelith: live in-game translation
 
-Esta herramienta es **gratis** y se mantiene gracias a la comunidad:
+Babelith goes inside the game and translates what appears while you play, including text no tool can extract in advance — menus, plugin text, anything built at runtime. On most engines you can change the language from a panel inside the game (Shift+B).
 
-- ☕ **[Patreon](https://www.patreon.com/cw/ultrarenpytranslator)** — apoyá el desarrollo y desbloqueá features anticipadas.
-- 💬 **[Discord](https://discord.gg/TzaPdszWG)** — soporte, reportar bugs, sugerencias y comunidad.
+| | Free | Free Patreon follow | Any paid tier | Gold |
+|---|:-:|:-:|:-:|:-:|
+| Translate Ren'Py, RPG Maker, Unity, GameMaker, TyranoScript games | ✅ | ✅ | ✅ | ✅ |
+| Every translation service and tool | ✅ | ✅ | ✅ | ✅ |
+| Godot · Android port (JoiPlay / APK) | | ✅ | ✅ | ✅ |
+| Babelith | | 2 games a week | ✅ unlimited | ✅ unlimited |
+| Babelith inside Android APKs | | | ✅ | ✅ |
+| Your signature in the Babelith panel · Godot banner removed | | | | ✅ |
+
+Tiers and prices: **[Patreon](https://www.patreon.com/cw/ultrarenpytranslator)**.
 
 ---
 
-## ⚠️ Aviso legal
+## Troubleshooting
 
-Ultra Ren'Py Translator es una **herramienta de traducción**. No incluye, distribuye ni descarga juegos. Usala únicamente con juegos que poseés legalmente. Las traducciones automáticas pueden contener errores. El proyecto no se responsabiliza por el uso que se le dé a la herramienta ni por el contenido de los juegos traducidos.
+| Problem | What to do |
+|---|---|
+| **Google says "rate-limit" / nothing translates** | Switch to **Bing (Ultra)** or **Multi-Engine**. Google limits IPs that translate a lot. |
+| **Missing lines after translating** | Update to the latest version and translate again. On supported engines, Babelith covers text that can't be extracted in advance. |
+| **Empty boxes instead of letters** | The game's font lacks those characters. On Unity, Babelith adds fallback fonts for Chinese, Japanese and Korean. |
+| **The game crashes after translating** | Remove the translation (or restore the backup) from the app and report it on Discord with the diagnostic report. |
 
-Las marcas Ren'Py, RPG Maker, Unity y Godot pertenecen a sus respectivos dueños. Este proyecto no está afiliado a ellos.
+If the app itself fails, it writes **`ultra_renpy_crash_log.txt`** next to the `.exe` — share it on [Discord](https://discord.gg/TzaPdszWG).
 
 ---
+
+## Español
+
+**Ultra Translator** (antes Ultra Ren'Py Translator) traduce juegos de **Ren'Py, RPG Maker, Unity, Unreal Engine, Godot, TyranoScript, Wolf RPG y GameMaker** a 208 idiomas. Gratis, portable y para Windows. Con **Babelith**, el juego se traduce solo mientras juegas.
+
+1. [Descarga el `.zip`](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest) y extráelo donde quieras.
+2. Abre **`UltraRenpyTranslator.exe`**: no hace falta Python y se actualiza solo.
+3. Suelta la carpeta del juego: detecta el motor y abre la pestaña que corresponde.
+
+Qué hace con cada motor, explicado: [Ren'Py](https://www.ultra-translator.com/es/renpy) · [RPG Maker](https://www.ultra-translator.com/es/rpg-maker) · [Unity](https://www.ultra-translator.com/es/unity) · [Unreal Engine](https://www.ultra-translator.com/es/unreal-engine) · [Godot](https://www.ultra-translator.com/es/godot) · [TyranoScript](https://www.ultra-translator.com/es/tyranoscript) · [Wolf RPG](https://www.ultra-translator.com/es/wolf-rpg) · [GameMaker](https://www.ultra-translator.com/es/gamemaker) — [todos los motores](https://www.ultra-translator.com/es/engines).
+
+---
+
+## Support the project
+
+- **[Patreon](https://www.patreon.com/cw/ultrarenpytranslator)** — supporters get Babelith without limits and keep the project moving.
+- **[Discord](https://discord.gg/TzaPdszWG)** — help, bug reports and suggestions.
+
+---
+
+## Legal notice
+
+Ultra Translator is a **translation tool**. It does not include, distribute or download games. Use it only with games you legally own. Machine translations can contain mistakes.
+
+Ren'Py, RPG Maker, Unity, Unreal Engine, Godot, TyranoScript, Wolf RPG Editor and GameMaker are trademarks of their respective owners. This project is not affiliated with any of them.
 
 <div align="center">
 
-**Hecho con 💜 para la comunidad de visual novels.**
-
-[⬇️ Descargar](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest) · [💬 Discord](https://discord.gg/TzaPdszWG) · [☕ Patreon](https://www.patreon.com/cw/ultrarenpytranslator)
+[Download](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest) · [Website](https://www.ultra-translator.com/) · [Discord](https://discord.gg/TzaPdszWG) · [Patreon](https://www.patreon.com/cw/ultrarenpytranslator)
 
 </div>
