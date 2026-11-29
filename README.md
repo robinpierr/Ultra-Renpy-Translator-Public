@@ -10,7 +10,7 @@ Free, portable, Windows. With **Babelith**, the game translates itself while you
 [![Download](https://img.shields.io/github/v/release/robinpierr/Ultra-Renpy-Translator-Public?label=Download&style=for-the-badge)](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest)
 [![Website](https://img.shields.io/badge/Website-ultra--translator.com-7c5cff?style=for-the-badge)](https://www.ultra-translator.com/)
 [![Patreon](https://img.shields.io/badge/Patreon-Support-f96854?style=for-the-badge&logo=patreon)](https://www.patreon.com/cw/ultrarenpytranslator)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord)](https://discord.gg/TzaPdszWG)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord)](https://discord.gg/EdNg5cBQgZ)
 
 **[ultra-translator.com](https://www.ultra-translator.com/)** · [All engines](https://www.ultra-translator.com/engines) · [Español](#español)
 
@@ -118,7 +118,7 @@ Tiers and prices: **[Patreon](https://www.patreon.com/cw/ultrarenpytranslator)**
 | **Empty boxes instead of letters** | The game's font lacks those characters. On Unity, Babelith adds fallback fonts for Chinese, Japanese and Korean. |
 | **The game crashes after translating** | Remove the translation (or restore the backup) from the app and report it on Discord with the diagnostic report. |
 
-If the app itself fails, it writes **`ultra_renpy_crash_log.txt`** next to the `.exe` — share it on [Discord](https://discord.gg/TzaPdszWG).
+If the app itself fails, it writes **`ultra_renpy_crash_log.txt`** next to the `.exe` — share it on [Discord](https://discord.gg/EdNg5cBQgZ).
 
 ---
 
@@ -137,7 +137,7 @@ Qué hace con cada motor, explicado: [Ren'Py](https://www.ultra-translator.com/e
 ## Support the project
 
 - **[Patreon](https://www.patreon.com/cw/ultrarenpytranslator)** — supporters get Babelith without limits and keep the project moving.
-- **[Discord](https://discord.gg/TzaPdszWG)** — help, bug reports and suggestions.
+- **[Discord](https://discord.gg/EdNg5cBQgZ)** — help, bug reports and suggestions.
 
 ---
 
@@ -149,6 +149,6 @@ Ren'Py, RPG Maker, Unity, Unreal Engine, Godot, TyranoScript, Wolf RPG Editor an
 
 <div align="center">
 
-[Download](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest) · [Website](https://www.ultra-translator.com/) · [Discord](https://discord.gg/TzaPdszWG) · [Patreon](https://www.patreon.com/cw/ultrarenpytranslator)
+[Download](https://github.com/robinpierr/Ultra-Renpy-Translator-Public/releases/latest) · [Website](https://www.ultra-translator.com/) · [Discord](https://discord.gg/EdNg5cBQgZ) · [Patreon](https://www.patreon.com/cw/ultrarenpytranslator)
 
 </div>
